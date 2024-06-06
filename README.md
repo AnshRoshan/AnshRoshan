@@ -12,8 +12,11 @@
 
 ### 🛠 &nbsp;Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=ts,js,html,css,react,express,mongodb,nodejs,redux,nextjs,astro,python,vite,vercel,firebase)](https://skillicons.dev)
-[![My Skills](https://skillicons.dev/icons?i=docker,go,grafana,jenkins,kubernetes,prometheus,aws,linux,bash,matlab,figma)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=css,sass,react,express,mongodb,nodejs,redux,nextjs,astro,bun,pnpm,vite,vercel,tailwind,appwrite)](https://skillicons.dev)  
+[![My Skills](https://skillicons.dev/icons?i=docker,grafana,jenkins,kubernetes,terraform,prometheus,aws,ansible,git,github,githubactions)](https://skillicons.dev)  
+[![My Skills](https://skillicons.dev/icons?i=linux,bash,matlab,octave,arch,debian,arduino,regex,sublime)](https://skillicons.dev)  
+[![My Skills](https://skillicons.dev/icons?i=python,java,ts,js,html,md,go)](https://skillicons.dev)  
+
 ---
 
 ## My Certifications 🏅
