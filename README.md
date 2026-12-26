@@ -1,26 +1,59 @@
-# Ansh Roshan
+<a href="https://anshroshan.com/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/orbit-mobile.svg">
+    <img src="./assets/orbit.svg" width="100%" alt="Ansh Roshan · Full-stack AI Engineer at TCS · Bengaluru, India">
+  </picture>
+</a>
 
-I build tools that make software easier to inspect: how a model answered, how a database fits together, and where a project left off.
+<p align="center">
+  <a href="https://anshroshan.com/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://blog.anshroshan.com/">Blog</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/anshroshan">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://drive.google.com/file/d/1TF-POXkJmb7m69R3nLEwOrxdDkywTBfc/view">Résumé</a>
+</p>
 
-![Exploded view of a graphite assembly with an aqua glass core, a violet rail, and one amber indicator.](assets/hero.png)
+I build knowledge assistants and coding agents at **TCS**. I work across the stack, from retrieval and model evaluation to the interfaces people use to check an answer.
+
+**Open to AI engineering roles** · [ianshroshan@gmail.com](mailto:ianshroshan@gmail.com)
 
 ## Selected work
 
-### [OmniBench](https://github.com/AnshRoshan/llm-benchmark)
-Compare language models side by side, then follow the trace behind each result.
+<p>
+  <img src="./assets/loupe.svg" align="left" width="100" alt="">
+  <strong><a href="https://github.com/AnshRoshan/loupe">Loupe</a></strong> &nbsp;·&nbsp; Pull request review<br>
+  Loupe checks each AI review comment against the exact lines in a pull request.<br>
+  <a href="https://anshroshan.com/projects/loupe">Read the case study →</a>
+</p>
+<br clear="all">
 
-### [DB Architect](https://github.com/AnshRoshan/db-architect)
-Turn a database schema into diagrams, inspect the findings, and review a migration plan before making changes.
+<p>
+  <img src="./assets/ragstack.svg" align="left" width="100" alt="">
+  <strong><a href="https://github.com/AnshRoshan/ragstack">RAGStack</a></strong> &nbsp;·&nbsp; Document search<br>
+  RAGStack combines keyword, vector and graph search, then links each answer to its sources.<br>
+  <a href="https://anshroshan.github.io/ragstack/">Explore the demo →</a>
+</p>
+<br clear="all">
 
-### [Ctxfolio](https://github.com/AnshRoshan/ctxfolio)
-Keep decisions and next steps in a wiki alongside the code, so the next coding session starts with context.
+<p>
+  <img src="./assets/llm-benchmark.svg" align="left" width="100" alt="">
+  <strong><a href="https://github.com/AnshRoshan/llm-benchmark">OmniBench</a></strong> &nbsp;·&nbsp; Model evaluation<br>
+  Compare local and hosted models on the same task, down to each turn and its token cost.<br>
+  <a href="https://anshroshan.github.io/llm-benchmark/">Open the dashboard →</a>
+</p>
+<br clear="all">
 
-## Toolkit
+I also built [DB Architect](https://github.com/AnshRoshan/db-architect) to map database schemas and [Ctxfolio](https://github.com/AnshRoshan/ctxfolio) to keep project decisions alongside the code.
 
-![Three isometric modules: interface layers, an automation pipeline, and a connected graph.](assets/assembly-line.svg)
+## Tools I use
 
-- **Languages:** TypeScript, Python, Go, Java
-- **Web:** React, Next.js, Tailwind CSS
-- **Infrastructure:** Docker, Terraform, GitHub Actions
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/tools-mobile.svg">
+  <img src="./assets/tools.svg" width="100%" alt="Python, TypeScript, Go, React, Docker, Kubernetes, Terraform and AWS">
+</picture>
 
-[Explore all my repositories →](https://github.com/AnshRoshan?tab=repositories)
+## Engineering notes
+
+- [Designing agentic systems that do not fall over](https://blog.anshroshan.com/blog/designing-agentic-systems-that-dont-fall-over/)
+- [Shipping RAG that survives production](https://blog.anshroshan.com/blog/shipping-rag-that-survives-production/)
+
+[All repositories →](https://github.com/AnshRoshan?tab=repositories) &nbsp; · &nbsp; [Get in touch →](https://anshroshan.com/contact)
