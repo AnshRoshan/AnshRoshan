@@ -1,50 +1,26 @@
-<h2 align="center"> Hi, I am <a href="https://github.com/AnshRoshan">Ansh Roshan </a> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40"></h2>
-<p align="Right"> <img src="https://komarev.com/ghpvc/?username=anshroshan&label=Profile%20views&color=0e75b6&style=flat" alt="saha-7" /> </p>
+# Ansh Roshan
 
-<!----
-- 👀 I’m interested in python,java,javscipt
-- 🌱 I’m currently learning java.
-- 💞️ I’m looking to collaborate on anything that can help me.
-- 📫 How to reach me .through git hub
-- -->
+I build tools that make software easier to inspect: how a model answered, how a database fits together, and where a project left off.
 
+![Exploded view of a graphite assembly with an aqua glass core, a violet rail, and one amber indicator.](assets/hero.png)
 
+## Selected work
 
-### 🛠 &nbsp;Tech Stack
+### [OmniBench](https://github.com/AnshRoshan/llm-benchmark)
+Compare language models side by side, then follow the trace behind each result.
 
-[![My Skills](https://skillicons.dev/icons?i=css,sass,react,express,mongodb,nodejs,redux,nextjs,astro,bun,pnpm,vite,vercel,tailwind,appwrite)](https://skillicons.dev)  
-[![My Skills](https://skillicons.dev/icons?i=docker,grafana,jenkins,kubernetes,terraform,prometheus,aws,ansible,git,github,githubactions)](https://skillicons.dev)  
-[![My Skills](https://skillicons.dev/icons?i=linux,bash,matlab,octave,arch,debian,arduino,regex,sublime)](https://skillicons.dev)  
-[![My Skills](https://skillicons.dev/icons?i=python,java,ts,js,html,md,go)](https://skillicons.dev)  
+### [DB Architect](https://github.com/AnshRoshan/db-architect)
+Turn a database schema into diagrams, inspect the findings, and review a migration plan before making changes.
 
----
+### [Ctxfolio](https://github.com/AnshRoshan/ctxfolio)
+Keep decisions and next steps in a wiki alongside the code, so the next coding session starts with context.
 
-## My Certifications 🏅
+## Toolkit
 
-<p align="left">
+![Three isometric modules: interface layers, an automation pipeline, and a connected graph.](assets/assembly-line.svg)
 
-</p>
+- **Languages:** TypeScript, Python, Go, Java
+- **Web:** React, Next.js, Tailwind CSS
+- **Infrastructure:** Docker, Terraform, GitHub Actions
 
----
-
-
-### My GitHub Stats
-
-<table>
-  <tr>
-    <img src="https://github-profile-trophy.vercel.app/?username=anshroshan&row=1&column=9&no-bg=true"/>
-  </tr>
-  <tr>
-    <td>
-       <img src="https://github-readme-stats.vercel.app/api?username=anshroshan&count_private=true&show_icons=true&theme=tokyonight"/>
-    </td>
-        <td>  
-       <img src="https://github-readme-streak-stats.herokuapp.com/?user=anshroshan&theme=material-palenight" />
-    </td>
-  </tr>
-</table>
-
-<!---
-AnshRoshan/AnshRoshan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+[Explore all my repositories →](https://github.com/AnshRoshan?tab=repositories)
