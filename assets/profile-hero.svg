@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ansh Roshan</title>
+  <desc id="desc">Electrical engineering background, applied AI and open-source software. An original astronaut helmet sits inside a restrained technical orbit.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101820"/><stop offset="1" stop-color="#121F30"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#2B5684" stop-opacity=".55"/><stop offset="1" stop-color="#101820" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="edge"><rect x="1" y="1" width="1198" height="318" rx="22"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="318" rx="22" fill="url(#panel)" stroke="#3B4D64" stroke-width="2"/>
+  <g clip-path="url(#edge)">
+    <ellipse cx="920" cy="158" rx="370" ry="260" fill="url(#glow)"/>
+    <g fill="none" stroke="#6AA7E1" opacity=".24">
+      <ellipse cx="950" cy="163" rx="222" ry="102" transform="rotate(-25 950 163)"/>
+      <ellipse cx="950" cy="163" rx="248" ry="106" transform="rotate(24 950 163)"/>
+      <circle cx="950" cy="163" r="123" stroke-dasharray="4 10"/>
+    </g>
+    <g fill="#A4D0F9"><circle cx="733" cy="195" r="4" opacity=".74"/><circle cx="1129" cy="125" r="3" opacity=".72"/><circle cx="1024" cy="54" r="3" opacity=".58"/></g>
+    <path d="M62 66h28" stroke="#8CBDFF" stroke-width="4" stroke-linecap="round"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="105" y="72" fill="#A7C9EA" font-size="19" font-weight="700" letter-spacing="3">APPLIED AI / OPEN SOURCE</text>
+      <text x="60" y="159" fill="#F7FAFC" font-size="69" font-weight="700" letter-spacing="-2">Ansh Roshan</text>
+      <text x="63" y="207" fill="#C5D5E5" font-size="28">Electrical engineering background</text>
+      <text x="63" y="248" fill="#9BB0C5" font-size="23">AI systems · Data infrastructure · Developer tools</text>
+    </g>
+    <g transform="translate(858 71) scale(1.84)">
+      <rect x="1" y="1" width="98" height="98" rx="22" fill="#101C2C" stroke="#536C86" stroke-width="2"/>
+      <path fill="#F4F7FC" d="M50 13c18 0 32 14 32 33v24c0 7-6 13-13 13H31c-7 0-13-6-13-13V46c0-19 14-33 32-33z"/>
+      <rect x="12" y="45" width="12" height="24" rx="5" fill="#B7CADE"/>
+      <rect x="76" y="45" width="12" height="24" rx="5" fill="#B7CADE"/>
+      <path fill="#214F85" d="M50 28c14 0 25 9 25 22v9c0 6-5 11-11 11H36c-6 0-11-5-11-11v-9c0-13 11-22 25-22z"/>
+      <path fill="#80BFFF" d="M31 45c2-8 10-13 19-13 4 0 7 1 10 2-12 1-20 5-25 12z"/>
+      <path fill="#BCCFDF" d="M32 77h36v8c0 2-2 4-4 4H36c-2 0-4-2-4-4z"/>
+    </g>
+  </g>
+</svg>
