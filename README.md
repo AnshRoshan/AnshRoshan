@@ -1,59 +1,24 @@
-<a href="https://anshroshan.com/">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/orbit-mobile.svg">
-    <img src="./assets/orbit.svg" width="100%" alt="Ansh Roshan · Full-stack AI Engineer at TCS · Bengaluru, India">
-  </picture>
-</a>
+# Ansh Roshan
 
-<p align="center">
-  <a href="https://anshroshan.com/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://blog.anshroshan.com/">Blog</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/anshroshan">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://drive.google.com/file/d/1TF-POXkJmb7m69R3nLEwOrxdDkywTBfc/view">Résumé</a>
-</p>
+**Electrical engineering background · Applied AI · Open-source software**
 
-I build knowledge assistants and coding agents at **TCS**. I work across the stack, from retrieval and model evaluation to the interfaces people use to check an answer.
+I work on AI systems, data infrastructure and developer tools. I am interested in how these systems are designed, evaluated and made useful in real workflows.
 
-**Open to AI engineering roles** · [ianshroshan@gmail.com](mailto:ianshroshan@gmail.com)
+[Portfolio](https://anshroshan.com/) · [LinkedIn](https://www.linkedin.com/in/anshroshan)
 
-## Selected work
+## Selected open-source projects
 
-<p>
-  <img src="./assets/loupe.svg" align="left" width="100" alt="">
-  <strong><a href="https://github.com/AnshRoshan/loupe">Loupe</a></strong> &nbsp;·&nbsp; Pull request review<br>
-  Loupe checks each AI review comment against the exact lines in a pull request.<br>
-  <a href="https://anshroshan.com/projects/loupe">Read the case study →</a>
-</p>
-<br clear="all">
+### AI and data systems
 
-<p>
-  <img src="./assets/ragstack.svg" align="left" width="100" alt="">
-  <strong><a href="https://github.com/AnshRoshan/ragstack">RAGStack</a></strong> &nbsp;·&nbsp; Document search<br>
-  RAGStack combines keyword, vector and graph search, then links each answer to its sources.<br>
-  <a href="https://anshroshan.github.io/ragstack/">Explore the demo →</a>
-</p>
-<br clear="all">
+- **[LLMPrism (LLM Router)](https://github.com/AnshRoshan/llmrouter)** — Cache-aware model and backend selection for existing LLM gateways, balancing estimated quality, latency, cost and session reuse.
+- **[LightStack](https://github.com/AnshRoshan/lightstack)** — Local-first document intelligence with keyword, vector, graph and read-only SQL retrieval, with inspectable citations.
+- **[Botcrew](https://github.com/AnshRoshan/Botcrew)** — Self-hosted AI workspace for chat, agent delegation, scheduled routines and approval-aware tools.
+- **[DB Architect](https://github.com/AnshRoshan/db-architect)** — Metadata-first database architecture and evidence-backed change review.
 
-<p>
-  <img src="./assets/llm-benchmark.svg" align="left" width="100" alt="">
-  <strong><a href="https://github.com/AnshRoshan/llm-benchmark">OmniBench</a></strong> &nbsp;·&nbsp; Model evaluation<br>
-  Compare local and hosted models on the same task, down to each turn and its token cost.<br>
-  <a href="https://anshroshan.github.io/llm-benchmark/">Open the dashboard →</a>
-</p>
-<br clear="all">
+### Developer and collaboration tools
 
-I also built [DB Architect](https://github.com/AnshRoshan/db-architect) to map database schemas and [Ctxfolio](https://github.com/AnshRoshan/ctxfolio) to keep project decisions alongside the code.
+- **[Ctxfolio](https://github.com/AnshRoshan/ctxfolio)** — Repository-local Markdown context wiki and CLI to preserve decisions and contracts across coding-agent sessions.
+- **[Nodarc](https://github.com/AnshRoshan/Nodarc)** — Authenticated, self-hosted collaboration workspace built on [Rustpad](https://github.com/ekzhang/rustpad), with real-time editing, chat and file sharing.
+- **[create-reactor](https://github.com/AnshRoshan/create-reactor)** — Interactive CLI for scaffolding React projects from configurable stack options and presets.
 
-## Tools I use
-
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/tools-mobile.svg">
-  <img src="./assets/tools.svg" width="100%" alt="Python, TypeScript, Go, React, Docker, Kubernetes, Terraform and AWS">
-</picture>
-
-## Engineering notes
-
-- [Designing agentic systems that do not fall over](https://blog.anshroshan.com/blog/designing-agentic-systems-that-dont-fall-over/)
-- [Shipping RAG that survives production](https://blog.anshroshan.com/blog/shipping-rag-that-survives-production/)
-
-[All repositories →](https://github.com/AnshRoshan?tab=repositories) &nbsp; · &nbsp; [Get in touch →](https://anshroshan.com/contact)
+Explore each repository for its architecture, usage, limitations and contribution opportunities.
